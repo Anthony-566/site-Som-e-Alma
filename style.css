@@ -1,0 +1,184 @@
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #d9d9d9;
+  color:#1b0b2b;
+}
+
+
+header {
+  background-color:#1b0b2b;
+  color: white;
+  padding: 10px 0;
+}
+
+.menu {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 50px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff5a5f;
+}
+
+
+.intro {
+  background-color: #1b0b2b;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.intro h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.intro h2 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.banda {
+  color: #ff5a5f;
+}
+
+
+.icones {
+  background-color: #c2bfc4;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.icones h3 {
+  margin-bottom: 20px;
+  box-sizing: 30px;
+
+}
+
+.icones-container img {
+  width: 70px;
+  margin: 0 15px;
+}
+
+
+.sobre {
+  background-color: #a8a6a6;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.sobre h3 {
+  background-color: #1b0b2b;
+  color: white;
+  display: inline-block;
+  padding: 8px 15px;
+  border: 10px;
+}
+
+.sobre p {
+  margin-top: 20px;
+  line-height: 1.6;
+  font-size: 20px;
+
+}
+
+
+.shows {
+  background-color: #8f8d8d;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.shows h3 {
+  background-color: #1b0b2b;
+  color: white;
+  display: inline-block;
+  padding: 8px 15px;
+}
+
+.fotos-shows img {
+  width: 300px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+
+.agenda {
+  background-color: #3a5b6e;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.agenda h3 {
+  background-color: #fff;
+  color: #000;
+  display: inline-block;
+  padding: 8px 15px;
+  margin-bottom: 20px;
+}
+
+.agenda p {
+  margin: 6px 0;
+}
+
+
+.depoimentos {
+  background-color: #4e6485;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.depoimentos h3 {
+  background-color: #fff;
+  color: #000;
+  display: inline-block;
+  padding: 8px 15px;
+  margin-bottom: 20px;
+}
+
+.fotos-depo img {
+  width: 200px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+
+.contato {
+  background-color: #a8a6a6;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.contato h3 {
+  background-color: #000;
+  color: white;
+  display: inline-block;
+  padding: 8px 15px;
+  margin-bottom: 15px;
+}
+
+.contato p {
+  margin: 5px 0;
+  font-weight: bold;
+}
